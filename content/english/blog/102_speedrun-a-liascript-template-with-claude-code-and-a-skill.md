@@ -58,6 +58,11 @@ It currently bundles four skills:
 - **oersi-metadata** — `metadata.yml` files for publishing Open Educational Resources
 - **reference-checker** — validates scientific citations and detects fabricated sources
 
+> **Update (December 2026):** The collection has grown to seven skills, and two of them were renamed:
+> `template-development` is now **`liascript-templates`** and `exporter-workflow` is now **`liascript-exporter`**.
+> Use `npx skills add LiaScript/skills --skill liascript-templates` instead of the command below.
+> An overview of all skills is in [LiaScript Skills: Teach Your AI Agent LiaScript](/blog/liascript-skills-for-ai-agents/).
+
 #### Option 1 — via `npx` (recommended)
 
 The fastest way is the `skills` installer, which works with Claude Code, GitHub Copilot, Cursor, Gemini CLI, and 50+ other agents. No clone, no manual copying:
